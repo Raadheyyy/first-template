@@ -16,7 +16,6 @@ export default function Header() {
   }, []);
 
   // On non-home pages, the header might always need a background if there's no dark hero
-  const hasDarkBg = isHome && !scrolled;
   const headerBgClass = scrolled || !isHome ? 'bg-background/90 backdrop-blur-md py-4 shadow-sm' : 'bg-transparent py-6';
   const textColorClass = scrolled || !isHome ? 'text-ink' : 'text-white drop-shadow-md';
   const linkHoverClass = scrolled || !isHome ? 'hover:text-gold' : 'hover:text-gold';
