@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(0.985 0.003 80);
+  --color-ink: oklch(0.16 0.012 60);
+  --color-gold: oklch(0.78 0.13 82);
+  --color-gold-soft: oklch(0.86 0.09 84);
+  --color-muted: #e5e5e5;
+  --color-border: #d4d4d4;
+  
+  --font-display: 'Cormorant Garamond', serif;
+  --font-sans: 'Inter', sans-serif;
+  
+  --letter-spacing-luxe: 0.28em;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 300;
+  }
+}
+
+@layer utilities {
+  .tracking-luxe {
+    letter-spacing: var(--letter-spacing-luxe);
+  }
+  
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, oklch(0.7 0.14 78), oklch(0.88 0.1 86), oklch(0.72 0.14 80));
+  }
+  
+  .text-gold-gradient {
+    background: linear-gradient(135deg, oklch(0.7 0.14 78), oklch(0.88 0.1 86), oklch(0.72 0.14 80));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+}
