@@ -26,9 +26,9 @@ export default function Header() {
         <Link to="/" className="flex items-center gap-4 group">
           <div className="relative h-8 w-12 flex items-center justify-center">
             {/* Using a simple CSS filter for dark/light logo swap if needed, or just standard logo */}
-            <img src="/logo.png" alt="Design Ahead Logo" className={`h-full w-auto object-contain transition-all duration-300 ${!isHome || scrolled ? 'opacity-90' : 'opacity-100'}`} />
+            <img src="/logo.png" alt="Amaze Architects Logo" className={`h-full w-auto object-contain transition-all duration-300 ${!isHome || scrolled ? 'opacity-90' : 'opacity-100'}`} />
           </div>
-          <span className={`text-[10px] tracking-luxe uppercase transition-colors duration-300 ${textColorClass}`}>Design Ahead Architects</span>
+          <span className={`text-[10px] tracking-luxe uppercase transition-colors duration-300 ${textColorClass}`}>Amaze Architects & Consultant</span>
         </Link>
         <nav className="hidden md:flex items-center gap-8 text-[11px] tracking-luxe uppercase font-medium">
           <Link to="/projects" className={`transition-colors duration-300 ${textColorClass} ${linkHoverClass}`}>Work</Link>

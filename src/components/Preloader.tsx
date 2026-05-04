@@ -14,14 +14,14 @@ export default function Preloader({ onComplete }: { onComplete: () => void }) {
       initial={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.8, ease: "easeInOut" }}
-      className="fixed inset-0 z-[100] bg-ink flex items-center justify-center"
+      className="fixed inset-0 z-100 bg-ink flex items-center justify-center"
     >
       <motion.div
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1 }}
       >
-        <img src="/logo.png" alt="Design Ahead" className="h-20 w-auto object-contain" />
+        <img src="/logo.png" alt="Amaze Architects" className="h-20 w-auto object-contain" />
       </motion.div>
     </motion.div>
   );

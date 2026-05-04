@@ -9,7 +9,7 @@ export const projectsData = [
       'Year': '2024',
       'Budget': 'Undisclosed',
       'Area': '4,200 sq.ft.',
-      'Team': 'Design Ahead',
+      'Team': 'Amaze Architects',
       'Project Lead': 'Principal Architect'
     },
     images: ['/project1.png', '/project2.png', '/studio.png']
@@ -24,7 +24,7 @@ export const projectsData = [
       'Year': '2023',
       'Budget': '12.5M ₹',
       'Area': '12,000 sq.ft.',
-      'Team': 'Design Ahead',
+      'Team': 'Amaze Architects',
       'Project Lead': 'Lead Designer'
     },
     images: ['/project1.png', '/project2.png', '/studio.png']
@@ -39,7 +39,7 @@ export const projectsData = [
       'Year': '2023',
       'Budget': '8.2M ₹',
       'Area': '3,800 sq.ft.',
-      'Team': 'Design Ahead',
+      'Team': 'Amaze Architects',
       'Project Lead': 'Principal Architect'
     },
     images: ['/project2.png', '/project1.png', '/studio.png']
@@ -54,7 +54,7 @@ export const projectsData = [
       'Year': '2022',
       'Budget': '5.0M ₹',
       'Area': '2,500 sq.ft.',
-      'Team': 'Design Ahead',
+      'Team': 'Amaze Architects',
       'Project Lead': 'Senior Architect'
     },
     images: ['/studio.png', '/project2.png', '/project1.png']
@@ -69,7 +69,7 @@ export const projectsData = [
       'Year': '2022',
       'Budget': '3.5M ₹',
       'Area': '1,800 sq.ft.',
-      'Team': 'Design Ahead',
+      'Team': 'Amaze Architects',
       'Project Lead': 'Interior Lead'
     },
     images: ['/project1.png', '/project2.png', '/studio.png']
@@ -84,7 +84,7 @@ export const projectsData = [
       'Year': '2021',
       'Budget': '25.0M ₹',
       'Area': '22,000 sq.ft.',
-      'Team': 'Design Ahead',
+      'Team': 'Amaze Architects',
       'Project Lead': 'Principal Architect'
     },
     images: ['/project2.png', '/studio.png', '/project1.png']
@@ -93,7 +93,7 @@ export const projectsData = [
 
 export const testimonialsData = [
   {
-    quote: "Design Ahead transformed our plot into a residence that feels both monumental and intimate. Every line, every shadow — considered.",
+    quote: "Amaze Architects transformed our plot into a residence that feels both monumental and intimate. Every line, every shadow — considered.",
     author: "Aarav & Meera Saxena",
     project: "Private Residence",
     location: "Villa Aravalli, Ajmer",
@@ -135,3 +135,52 @@ export const testimonialsData = [
     image: "/studio.png"
   }
 ];
+
+export const servicesData = [
+  { title: 'Architectural Drawings', description: 'Detailed plans and blueprints for your vision.' },
+  { title: 'Vaastu Shastra', description: 'Harmonizing your living space with ancient wisdom.' },
+  { title: 'Interior Design', description: 'Curated interiors that reflect your personality.' },
+  { title: 'Landscape', description: 'Outdoor spaces that breathe life into your property.' },
+  { title: 'Construction', description: 'Quality building and execution with precision.' },
+  { title: 'Real Estate', description: 'Guidance and consultancy for property investments.' },
+  { title: 'Project Management', description: 'End-to-end oversight for seamless delivery.' }
+];
+
+export const videosData = [
+  {
+    id: 'video1',
+    title: 'Roof Waterproofing Chemicals | Construction Materials',
+    thumbnail: '/project1.png',
+    youtubeId: '7aEGcDK7tXQ'
+  },
+  {
+    id: 'video2',
+    title: 'Vaastu Shastra for Kitchen | वास्तु शास्त्र',
+    thumbnail: '/studio.png',
+    youtubeId: 'fXQE8SxCqkA'
+  },
+  {
+    id: 'video3',
+    title: 'Modern Architecture Trends 2024',
+    thumbnail: '/project2.png',
+    youtubeId: 'PLMvZffdlxc'
+  },
+  {
+    id: 'video4',
+    title: 'Sustainable Design Practices',
+    thumbnail: '/project1.png',
+    youtubeId: 'ydTKxMBHc90'
+  }
+];
+
+export const contactInfo = {
+  address: 'Adarsh Nagar, Ajmer, Rajasthan 305001',
+  email: 'amazearchitects23@gmail.com',
+  phones: ['+91 70141 90030', '0145-3581791'],
+  socials: {
+    instagram: '#',
+    facebook: '#',
+    youtube: '#',
+    whatsapp: 'https://wa.me/917014190030'
+  }
+};

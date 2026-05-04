@@ -31,14 +31,14 @@ export default function ProjectModal({ selectedProject, setSelectedProject }: { 
             <div className="p-8 md:p-12 flex flex-col h-full">
               <button 
                 onClick={() => setSelectedProject(null)}
-                className="flex items-center gap-2 text-ink hover:text-gold transition-colors mb-16 text-sm font-medium w-fit"
+                className="flex items-center gap-2 text-ink hover:text-accent transition-colors mb-16 text-sm font-medium w-fit"
               >
                 <ArrowLeft size={16} /> close
               </button>
 
               <h2 className="text-5xl md:text-6xl text-ink font-display font-medium mb-12">{selectedProject.title}</h2>
               
-              <div className="flex flex-col gap-5 flex-grow">
+              <div className="flex flex-col gap-5 grow">
                 {Object.entries(selectedProject.details).map(([key, value]) => (
                   <div key={key} className="border-b border-border/60 pb-2">
                     <div className="text-[11px] text-ink/40 mb-1">{key}</div>
@@ -47,8 +47,8 @@ export default function ProjectModal({ selectedProject, setSelectedProject }: { 
                 ))}
               </div>
 
-              <div className="mt-16 text-gold font-display italic text-4xl">
-                da
+              <div className="mt-16 text-accent font-display italic text-4xl">
+                aa
               </div>
             </div>
           </div>
